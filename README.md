@@ -2,7 +2,7 @@
 
 # haii, i'm jake :3
 
-**he/him · CS @ Exeter · Junior Dev @ WPA**
+**he/him | CompSci @ Exeter | Junior Dev @ WPA**
 
 currently messing around with agentic workflows and evals
 
