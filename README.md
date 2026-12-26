@@ -4,7 +4,7 @@
 
 **he/him · CS @ Exeter · Junior Dev @ WPA**
 
-i like messing around with AI, and building completely randomly stuff
+currently messing around with agentic workflows and evals
 
 [linkedin](https://www.linkedin.com/in/jakefordy/)
 
@@ -12,20 +12,19 @@ i like messing around with AI, and building completely randomly stuff
 
 ---
 
-### 🤖 currently messing with
+### 🧰 stuff I use
 
-- AI agents, LLMs and making models do shit
-- locking in with scary life stuff
-- spending wayyyy too much time "optimising" my obsidian setup
+**languages**
 
-### 🛠️ things I've made
+![languages](https://skillicons.dev/icons?i=py,java,js,ts,cs,haskell,bash,html,css)
 
-**[FinAI](https://github.com/JakeFordy/FinAI)**  
-- AI banking app built in 24 hours at HackSouthWest 2026.  
-- 🏆 Most Innovative · 🏆 Best Documentation & Outreach
+**frameworks + tools**
 
-**Tournamento**  
-- Live tournament tracking for squash clubs. Started as a stupid little project, now I'm somehow turning it into an actual product.
+![frameworks and tools](https://skillicons.dev/icons?i=react,nextjs,electron,vite,dotnet)
+
+**laptop setup**
+
+Fedora + Hyprland, kitty + tmux + zsh
 
 ---
 
@@ -37,6 +36,6 @@ Satisfactory · War Thunder · Team Fortress 2 · RimWorld · SCP: Secret Labora
 
 <div align="center">
 
-*thanks for stopping by :3*
+*ask me about ML/AI :3*
 
 </div>
