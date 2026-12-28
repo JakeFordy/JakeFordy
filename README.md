@@ -20,11 +20,11 @@ currently messing around with agentic workflows and evals
 
 **frameworks + tools**
 
-![frameworks and tools](https://skillicons.dev/icons?i=react,nextjs,electron,vite,dotnet)
+![frameworks and tools](https://skillicons.dev/icons?i=react,nextjs,nodejs,electron,vite,dotnet,pytorch,sklearn,mysql,mongodb,docker)
 
 **laptop setup**
 
-Fedora + Hyprland, kitty + tmux + zsh
+fedora + hyprland, kitty + tmux + zsh
 
 ---
 
